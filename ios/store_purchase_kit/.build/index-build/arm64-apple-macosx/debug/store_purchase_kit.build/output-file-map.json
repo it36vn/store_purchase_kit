@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/.build/index-build/arm64-apple-macosx/debug/store_purchase_kit.build/primary.swiftdeps"
+  },
+  "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/Sources/store_purchase_kit/StoreKitManager.swift": {
+    "dependencies": "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/.build/index-build/arm64-apple-macosx/debug/store_purchase_kit.build/StoreKitManager.d",
+    "object": "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/.build/index-build/arm64-apple-macosx/debug/store_purchase_kit.build/StoreKitManager.swift.o",
+    "swiftmodule": "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/.build/index-build/arm64-apple-macosx/debug/store_purchase_kit.build/StoreKitManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/.build/index-build/arm64-apple-macosx/debug/store_purchase_kit.build/StoreKitManager.swiftdeps",
+    "diagnostics": "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/.build/index-build/arm64-apple-macosx/debug/store_purchase_kit.build/StoreKitManager.dia"
+  },
+  "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/Sources/store_purchase_kit/StorePurchaseKitPlugin.swift": {
+    "dependencies": "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/.build/index-build/arm64-apple-macosx/debug/store_purchase_kit.build/StorePurchaseKitPlugin.d",
+    "object": "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/.build/index-build/arm64-apple-macosx/debug/store_purchase_kit.build/StorePurchaseKitPlugin.swift.o",
+    "swiftmodule": "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/.build/index-build/arm64-apple-macosx/debug/store_purchase_kit.build/StorePurchaseKitPlugin~partial.swiftmodule",
+    "swift-dependencies": "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/.build/index-build/arm64-apple-macosx/debug/store_purchase_kit.build/StorePurchaseKitPlugin.swiftdeps",
+    "diagnostics": "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/.build/index-build/arm64-apple-macosx/debug/store_purchase_kit.build/StorePurchaseKitPlugin.dia"
+  }
+}

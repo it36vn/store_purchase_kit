@@ -1,0 +1,38 @@
+name: store_purchase_kit
+description: "Enterprise Flutter Store Purchase Library using Native StoreKit2 and Google Billing with MethodChannel/EventChannel by IT36VN.com"
+version: 1.0.0
+homepage: https://it36vn.com
+
+environment:
+  sdk: ^3.12.2
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.it36vn.store_purchase_kit
+        pluginClass: StorePurchaseKitPlugin
+      ios:
+        pluginClass: StorePurchaseKitPlugin
+
+topics: 
+  - purchase 
+  - billing 
+  - storekit 
+  - google-play 
+  - payment
+
+false_secrets: 
+  - ios/**/*.storekit 
+  - lib/SandboxPurchase/**

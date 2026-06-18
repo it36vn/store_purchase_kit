@@ -1,0 +1,3 @@
+module store_purchase_kit {
+    header "/Users/kksoft/store_purchase_kit/ios/store_purchase_kit/.build/index-build/arm64-apple-macosx/debug/store_purchase_kit.build/include/store_purchase_kit-Swift.h"
+}

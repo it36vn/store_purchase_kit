@@ -1,0 +1,1 @@
+enum PurchaseEnvironment { sandbox, production }
